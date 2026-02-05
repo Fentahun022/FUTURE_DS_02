@@ -1,0 +1,10 @@
+{
+    "overall_churn_rate": "26.6%",
+    "top_drivers": [
+        "MonthlyCharges",
+        "SeniorCitizen",
+        "TotalCharges"
+    ],
+    "avg_tenure_churn": "18.0 months",
+    "avg_tenure_retain": "37.7 months"
+}

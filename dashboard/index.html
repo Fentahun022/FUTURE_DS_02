@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Churn Analysis | Future Interns</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Customer Retention Analytics</h1>
+            <p class="subtitle">Driving Growth through Data-Driven Insights & Retention Strategy</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Overall Churn Rate</div>
+                <div id="churn-rate" class="stat-value">26.6%</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Avg Tenure (Churned)</div>
+                <div id="tenure-churn" class="stat-value">18.0 Mo</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Avg Tenure (Retained)</div>
+                <div id="tenure-retain" class="stat-value">37.7 Mo</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Top Risk Driver</div>
+                <div id="top-driver" class="stat-value">Monthly Charges</div>
+            </div>
+        </div>
+
+        <div class="main-grid">
+            <div class="card">
+                <h2>Churn Distribution</h2>
+                <div class="chart-container">
+                    <img src="assets/churn_distribution.png" alt="Churn Distribution">
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Retention by Contract Type</h2>
+                <div class="chart-container">
+                    <img src="assets/churn_by_contract.png" alt="Churn by Contract">
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Tenure Lifetime Patterns</h2>
+                <div class="chart-container">
+                    <img src="assets/tenure_distribution.png" alt="Tenure Distribution">
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Service Type Impact</h2>
+                <div class="chart-container">
+                    <img src="assets/churn_by_internet.png" alt="Churn by Internet Service">
+                </div>
+            </div>
+
+            <div class="card recommendations">
+                <h2>Strategic Recommendations</h2>
+                <div class="rec-item">
+                    <strong>Improve New Customer Onboarding:</strong> With churners leaving twice as fast (18 months vs 38 months), the first year is critical. Implement milestone-based rewards and high-touch support for new accounts.
+                </div>
+                <div class="rec-item">
+                    <strong>Incentivize Long-term Contracts:</strong> Month-to-month contracts show significantly higher churn. Offer a "2 months free" incentive to transition high-value users to annual plans.
+                </div>
+                <div class="rec-item">
+                    <strong>Price Optimization:</strong> High Monthly Charges is the leading churn driver. Introduce "Value Tiers" or loyalty discounts for long-tenured customers to prevent price-based switching.
+                </div>
+                <div class="rec-item">
+                    <strong>Target Fiber Optic Stability:</strong> Internet service type impacts churn. Ensure Fiber Optic service quality meets expectations, as these customers represent high-value but high-churn risk segments.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
